@@ -1,0 +1,39 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "chremastics"
+version = "${version}"
+displayName = "Chremastics"
+updateJSONURL="https://api.modrinth.com/updates/chremastics/forge_updates.json?neoforge=only"
+authors = "Vortianski"
+description = '''
+Terraria-inspired monetary system for Minecraft
+'''
+logoFile = "logo.png"
+
+[[dependencies.chremastics]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.chremastics]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.chremastics]]
+modId = "vortylib"
+type = "required"
+versionRange = "[1.3.3,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "chremastics.mixins.json"

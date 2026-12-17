@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "xox.labvorty.chremastics.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LivingEntityMixin",
+    "VillagerMixin",
+    "AbstractVillagerMixin",
+    "WanderingTraderMixin",
+    "MerchantContainerMixin",
+    "MerchantMenuMixin",
+    "AbstractContainerMenuMixin",
+    "SlotMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "ItemEntityMixin",
+    "MerchantScreenMixin"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "chremastics",
+  "version": "${version}",
+  "name": "Chremastics",
+  "description": "Terraria-inspired monetary system for Minecraft",
+  "authors": [
+    "Vortianski"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/members/vortianski/projects",
+    "sources": "https://github.com/Vortianski/Chremastics"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "xox.labvorty.chremastics.fabric.ChremasticsModFabric"
+    ],
+    "client": [
+      "xox.labvorty.chremastics.fabric.client.ChremasticsModFabricClient"
+    ],
+    "jade": [
+      "xox.labvorty.chremastics.compat.jade.ChremasticsJadePlugin"
+    ]
+  },
+  "mixins": [
+    "chremastics.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "vortylib": "*"
+  },
+  "suggests": {
+    "waystones": "*"
+  }
+}
